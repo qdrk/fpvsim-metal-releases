@@ -8,9 +8,11 @@ FPVSIM METAL is a lightweight native FPV racer. Fly official courses and tracks 
 | --- | --- |
 | Windows x64 | **[Windows ZIP](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.1/FPVSIM-METAL-0.1.1-Windows-x64.zip)** · [SHA-256](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.1/FPVSIM-METAL-0.1.1-Windows-x64.zip.sha256) |
 | Linux x86-64 | [AppImage](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.1/FPVSIM-METAL-0.1.1-Linux-x86_64.AppImage) · [Debian package](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.1/fpvsim-metal_0.1.1_amd64.deb) · [Portable archive](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.1/FPVSIM-METAL-0.1.1-Linux-x86_64.tar.gz) |
-| macOS 11+ on Apple Silicon or Intel | [Universal ZIP](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.0/FPVSIM-METAL-0.1.0-macOS-universal.zip) · [SHA-256](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.0/FPVSIM-METAL-0.1.0-macOS-universal.zip.sha256) |
+| macOS 11+ on Apple Silicon or Intel | [Universal ZIP](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.1/FPVSIM-METAL-0.1.1-macOS-universal.zip) · [SHA-256](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.1/FPVSIM-METAL-0.1.1-macOS-universal.zip.sha256) |
+| iOS | Coming soon |
+| Android | Coming soon |
 
-[Windows and Linux release notes](https://github.com/qdrk/fpvsim-metal-releases/releases/tag/v0.1.1) · [Windows and Linux checksums](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.1/SHA256SUMS)
+[METAL 0.1.1 release notes](https://github.com/qdrk/fpvsim-metal-releases/releases/tag/v0.1.1) · [Windows and Linux checksums](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.1/SHA256SUMS)
 
 ## Start flying
 
