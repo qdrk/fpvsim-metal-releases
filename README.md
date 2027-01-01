@@ -6,13 +6,13 @@ FPVSIM METAL is a lightweight native FPV racer. Fly official courses and tracks 
 
 | Platform | Download |
 | --- | --- |
-| Windows x64 · 0.1.2 | **[Windows ZIP](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.2/FPVSIM-METAL-0.1.2-Windows-x64.zip)** · [SHA-256](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.2/FPVSIM-METAL-0.1.2-Windows-x64.zip.sha256) |
+| Windows x64 · 0.1.3 | **[Windows ZIP](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.3/FPVSIM-METAL-0.1.3-Windows-x64.zip)** · [SHA-256](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.3/FPVSIM-METAL-0.1.3-Windows-x64.zip.sha256) |
 | Linux x86-64 · 0.1.2 | [AppImage](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.2/FPVSIM-METAL-0.1.2-Linux-x86_64.AppImage) · [Debian package](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.2/fpvsim-metal_0.1.2_amd64.deb) · [Portable archive](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.2/FPVSIM-METAL-0.1.2-Linux-x86_64.tar.gz) |
 | macOS 11+ on Apple Silicon or Intel · 0.1.2 | [Universal ZIP](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.2/FPVSIM-METAL-0.1.2-macOS-universal.zip) · [SHA-256](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.2/FPVSIM-METAL-0.1.2-macOS-universal.zip.sha256) |
 | iOS | Coming soon |
 | Android | Coming soon |
 
-[METAL 0.1.2 release notes](https://github.com/qdrk/fpvsim-metal-releases/releases/tag/v0.1.2) · [Linux checksums](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.2/SHA256SUMS)
+[Windows 0.1.3 release notes](https://github.com/qdrk/fpvsim-metal-releases/releases/tag/v0.1.3) · [macOS and Linux 0.1.2 release notes](https://github.com/qdrk/fpvsim-metal-releases/releases/tag/v0.1.2) · [Linux checksums](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.2/SHA256SUMS)
 
 ## Start flying
 
@@ -29,7 +29,7 @@ The game checks activation at launch. You can continue flying solo if your conne
 
 ## 简体中文
 
-**[下载 Windows 64 位版](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.2/FPVSIM-METAL-0.1.2-Windows-x64.zip)**  ·  [SHA-256 校验文件](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.2/FPVSIM-METAL-0.1.2-Windows-x64.zip.sha256)  ·  [中文快速入门](https://fpvsim.com/how-tos/simulator/getting-started/fpvsim-metal?lang=zh-CN)
+**[下载 Windows 64 位版](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.3/FPVSIM-METAL-0.1.3-Windows-x64.zip)**  ·  [SHA-256 校验文件](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.3/FPVSIM-METAL-0.1.3-Windows-x64.zip.sha256)  ·  [中文快速入门](https://fpvsim.com/how-tos/simulator/getting-started/fpvsim-metal?lang=zh-CN)
 
 1. 下载并完整解压 ZIP 压缩包。请将 `FPVSIM METAL.exe` 和 `content` 文件夹保留在同一目录下。
 2. 登录 [FPVSIM 账户](https://fpvsim.com/account)，在 **FPVSIM METAL** 下选择 **Get desktop key** 获取激活码。使用本游戏需要购买相应的模拟器授权。
