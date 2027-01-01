@@ -7,18 +7,18 @@ FPVSIM METAL is a lightweight native FPV racer. Fly official courses and tracks 
 | Platform | Download |
 | --- | --- |
 | Windows x64 · 0.1.3 | **[Windows ZIP](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.3/FPVSIM-METAL-0.1.3-Windows-x64.zip)** · [SHA-256](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.3/FPVSIM-METAL-0.1.3-Windows-x64.zip.sha256) |
-| Linux x86-64 · 0.1.2 | [AppImage](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.2/FPVSIM-METAL-0.1.2-Linux-x86_64.AppImage) · [Debian package](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.2/fpvsim-metal_0.1.2_amd64.deb) · [Portable archive](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.2/FPVSIM-METAL-0.1.2-Linux-x86_64.tar.gz) |
+| Linux x86-64 · 0.1.3 | [AppImage](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.3/FPVSIM-METAL-0.1.3-Linux-x86_64.AppImage) · [Ubuntu / Debian package](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.3/fpvsim-metal_0.1.3_amd64.deb) · [Portable archive](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.3/FPVSIM-METAL-0.1.3-Linux-x86_64.tar.gz) |
 | macOS 11+ on Apple Silicon or Intel · 0.1.2 | [Universal ZIP](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.2/FPVSIM-METAL-0.1.2-macOS-universal.zip) · [SHA-256](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.2/FPVSIM-METAL-0.1.2-macOS-universal.zip.sha256) |
 | iOS | Coming soon |
 | Android | Coming soon |
 
-[Windows 0.1.3 release notes](https://github.com/qdrk/fpvsim-metal-releases/releases/tag/v0.1.3) · [macOS and Linux 0.1.2 release notes](https://github.com/qdrk/fpvsim-metal-releases/releases/tag/v0.1.2) · [Linux checksums](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.2/SHA256SUMS)
+[Windows and Linux 0.1.3 release notes](https://github.com/qdrk/fpvsim-metal-releases/releases/tag/v0.1.3) · [macOS 0.1.2 release notes](https://github.com/qdrk/fpvsim-metal-releases/releases/tag/v0.1.2) · [Linux checksums](https://github.com/qdrk/fpvsim-metal-releases/releases/download/v0.1.3/SHA256SUMS)
 
 ## Start flying
 
 1. Choose the download for your system and check its SHA-256 checksum.
    - **Windows** — Extract the whole ZIP. Keep `FPVSIM METAL.exe` next to `content`.
-   - **Linux** — Use a Vulkan driver and glibc 2.35 or newer. Install the Debian package, make the AppImage executable, or extract the portable archive and run `./fpvsim-metal` from its folder.
+   - **Linux** — Use a Vulkan driver and glibc 2.35 or newer. On Ubuntu 22.04 or later, run `sudo apt install ./fpvsim-metal_0.1.3_amd64.deb` from the download folder to install METAL and its dependencies. You can also make the AppImage executable or extract the portable archive and run `./fpvsim-metal`. On X11, the portable formats need `libxkbcommon-x11-0`.
    - **macOS** — Unzip the archive and move `FPVSIM METAL.app` to Applications.
 2. Sign in to [your FPVSIM account](https://fpvsim.com/account) and select **FPVSIM METAL → Get desktop key**. An eligible simulator purchase is required.
 3. Launch METAL, paste your key and activate. Connect your transmitter in USB joystick mode and lower the throttle.
